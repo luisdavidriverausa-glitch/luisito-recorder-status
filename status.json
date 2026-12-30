@@ -1,6 +1,6 @@
 {
-  "locked": false,
-  "min_version": "1.0.0",
-  "message": "Estamos subiendo una actualizacion. Espera un momento.",
-  "download_url": "https://tu-link-de-descarga.com"
+  "bloqueado": false,
+  "versión_mínima": "1.0.0",
+  "mensaje": "Estamos subiendo una actualizacion. Espera un momento.",
+  "descargar_url": "https://tu-link-de-descarga.com"
 }
